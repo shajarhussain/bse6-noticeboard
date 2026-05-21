@@ -1,0 +1,190 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6fb;
+  color: #1f2937;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.site-header {
+  background: #111827;
+  color: white;
+  padding: 22px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.site-header h1 {
+  margin: 0 0 6px;
+  font-size: 30px;
+}
+
+.site-header p {
+  margin: 0;
+  color: #d1d5db;
+}
+
+.user-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+}
+
+button {
+  border: none;
+  background: #2563eb;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.auth-card,
+.notice-form,
+.feed-section {
+  max-width: 900px;
+  margin: 25px auto;
+  background: white;
+  padding: 24px;
+  border-radius: 14px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+}
+
+.auth-card h2,
+.notice-form h2,
+.feed-section h2 {
+  margin-top: 0;
+}
+
+form {
+  display: grid;
+  gap: 12px;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.link-btn {
+  background: none;
+  color: #2563eb;
+  padding: 0;
+}
+
+.link-btn:hover {
+  background: none;
+  text-decoration: underline;
+}
+
+.board {
+  padding: 0 20px 40px;
+}
+
+.feed-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.feed-header select {
+  max-width: 180px;
+}
+
+.notice-list {
+  display: grid;
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.notice-card {
+  border: 1px solid #e5e7eb;
+  border-left: 6px solid #2563eb;
+  padding: 18px;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.notice-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.badge {
+  padding: 5px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: bold;
+  background: #e5e7eb;
+}
+
+.badge.general {
+  background: #e0f2fe;
+  color: #075985;
+}
+
+.badge.academic {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.badge.event {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.badge.urgent {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.notice-card h3 {
+  margin: 10px 0;
+}
+
+.notice-card p {
+  line-height: 1.5;
+}
+
+.delete-btn {
+  background: #dc2626;
+}
+
+.delete-btn:hover {
+  background: #b91c1c;
+}
+
+.empty-text,
+.loading-page {
+  text-align: center;
+  color: #6b7280;
+}
