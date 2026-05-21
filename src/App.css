@@ -117,6 +117,22 @@ textarea {
   max-width: 180px;
 }
 
+.feed-summary {
+  margin: 6px 0 0;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.feed-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.feed-actions select {
+  min-width: 160px;
+}
+
 .notice-list {
   display: grid;
   gap: 16px;
@@ -137,6 +153,12 @@ textarea {
   align-items: center;
   gap: 10px;
   margin-bottom: 8px;
+}
+
+.notice-badges {
+  display: flex;
+  gap: 8px;
+  align-items: center;
 }
 
 .badge {
@@ -167,6 +189,15 @@ textarea {
   color: #991b1b;
 }
 
+.owner-badge {
+  padding: 5px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: bold;
+  background: #ede9fe;
+  color: #5b21b6;
+}
+
 .notice-card h3 {
   margin: 10px 0;
 }
@@ -187,4 +218,32 @@ textarea {
 .loading-page {
   text-align: center;
   color: #6b7280;
+}
+
+@media (max-width: 700px) {
+  .site-header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+  }
+
+  .feed-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .feed-actions {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .feed-actions select {
+    min-width: 100%;
+  }
+
+  .notice-top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
 }
